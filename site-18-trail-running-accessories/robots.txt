@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kkvlove.github.io/site-18-trail-running-accessories/sitemap.xml

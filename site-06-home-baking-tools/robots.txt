@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kkvlove.github.io/site-06-home-baking-tools/sitemap.xml

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kkvlove.github.io/site-07-knife-care-sharpening/sitemap.xml

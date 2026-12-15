@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kkvlove.github.io/site-11-home-composting/sitemap.xml

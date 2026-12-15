@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kkvlove.github.io/site-15-birdwatching-optics-feeders/sitemap.xml

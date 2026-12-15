@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kkvlove.github.io/site-14-beginner-aquarium-gear/sitemap.xml
